@@ -1,0 +1,7 @@
+Eixo 1 — Modelagem Matemática Clássica e Equações de Reação-Difusão-Advecção: Fundamenta o comportamento físico do fogo através de equações diferenciais parciais (EDPs) como a Fisher-KPP, traduzindo processos como transferência de calor (difusão), consumo de biomassa (reação) e efeito do vento (advecção) para descrever o avanço da frente de chama.
+
+Eixo 2 — Physics-Informed Neural Networks (PINNs): Reúne as arquiteturas de aprendizado profundo que incorporam diretamente essas equações diferenciais na função de perda da rede neural, permitindo simular a propagação e descobrir parâmetros físicos ocultos a partir de poucos dados sem violar as leis da física.
+
+Eixo 3 — Modelagem Estocástica e Quantificação de Incerteza: Aborda a imprevisibilidade natural dos incêndios florestais e o ruído presente em observações reais, utilizando métodos Bayesianos e termos estocásticos para estimar margens de erro e intervalos de confiança nas previsões.
+
+Eixo 4 — Visão Computacional, Segmentação e Bases de Dados: Trata da ponte entre o mundo real e o modelo matemático, fornecendo técnicas e conjuntos de imagens/vídeos (como de drones e câmeras fixas) para detectar o fogo, segmentar a frente de chama e extrair o campo escalar $u(x,y,t)$ que alimenta o treinamento da rede.   
